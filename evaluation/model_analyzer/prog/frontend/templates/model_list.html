@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Model Listing</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Model ID</th>
+            <th>Accuracy</th>
+            <th>Recall</th>
+            <th>Threshold</th>
+            <th>Details</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for performance in performances %}
+        <tr>
+            <td>{{ performance.id }}</td>
+            <td>{{ performance.accuracy }}%</td>
+            <td>{{ performance.recall }}%</td>
+            <td>{{ performance.threshold }}</td>
+            <td><a href="/models/{{ performance.id }}">View Details</a></td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

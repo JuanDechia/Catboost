@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Model Details - {{ model.name }}</h2>
+<p>Accuracy: {{ model.accuracy }}%</p>
+<p>Recall: {{ model.recall }}%</p>
+<p>Threshold: {{ model.threshold }}</p>
+<!-- Additional details and plots can be displayed here -->
+{% endblock %}

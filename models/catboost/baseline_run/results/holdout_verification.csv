@@ -1,0 +1,5 @@
+band,threshold,val_precision,val_ci_lower,val_ci_upper,holdout_n,holdout_precision,holdout_ci_lower,holdout_ci_upper,holdout_total_pips,holdout_profit_factor,holdout_max_dd_pips,holdout_spread_impact_pct
+54%,0.5,0.5451,0.5166,0.5734,1214,0.5288,0.5007,0.5568,-1111.0,0.947,-2000.0,12.3
+55%,0.52,0.5595,0.5252,0.5932,871,0.5396,0.5064,0.5725,-681.0,0.952,-1762.0,13.0
+56%,0.53,0.5608,0.5259,0.595,844,0.5415,0.5077,0.5748,-656.0,0.952,-1754.0,13.1
+BANKABLE,0.54,0.5608,0.5259,0.595,843,0.5409,0.5072,0.5743,-665.0,0.951,-1754.0,13.1
